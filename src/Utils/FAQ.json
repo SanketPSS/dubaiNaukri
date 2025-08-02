@@ -1,0 +1,36 @@
+[
+    {
+        "AccordHead": " What services does your consultancy offer for job seekers in Dubai?",
+        "AccordBody": " Our consultancy provides resume writing, interview coaching, job search assistance, and personalized career counselling to help candidates secure employment in Dubai.",
+        "ids": "flush-collapseOne",
+        "target": "#flush-collapseOne"
+    }
+    ,
+    {
+        "AccordHead": "What industries do you specialize in?",
+        "AccordBody": "We specialize in a variety of industries, including finance, technology, healthcare, and hospitality, among others.",
+        "ids": "flush-collapseTwo",
+        "target": "#flush-collapseTwo"
+    }
+    ,
+    {
+        "AccordHead": "How long does it usually take to find a job through your consultancy?",
+        "AccordBody": "The timeline can vary based on individual circumstances and the job market. We'll work closely with you to expedite the process as much as possible.",
+        "ids": "flush-collapseThree",
+        "target": "#flush-collapseThree"
+    }
+    ,
+    {
+        "AccordHead": " Can you guarantee job placement in Dubai?",
+        "AccordBody": "While we cannot guarantee placement, we are committed to providing comprehensive support and the best possible opportunities for your job search.",
+        "ids": "flush-collapseFour",
+        "target": "#flush-collapseFour"
+    }
+    ,
+    {
+        "AccordHead": " How do I get in touch with your consultants for further questions or support?",
+        "AccordBody": "You can contact us via email, phone, or use the contact form on our website to reach out to our team for any additional questions.",
+        "ids": "flush-collapseFive",
+        "target": "#flush-collapseFive"
+    }
+]

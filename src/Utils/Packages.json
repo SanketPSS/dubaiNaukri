@@ -1,0 +1,43 @@
+[
+    {
+        "category": "STANDARD",
+        "packageName": "Package 1",
+        "packageDesc": "Dubai Job Guide",
+        "feature1": "Comprehensive guide to Dubai’s job market",
+        "feature2": "Job Search strategies & tips",
+        "feature3": "Access to exclusive job listing in Dubai",
+        "feature4": "Email support for 30 days.",
+        "fees": "1499"
+    }
+    ,
+      {
+        "category": "Most popular",
+        "packageName": "Package 2",
+        "packageDesc": "Dubai Job Guide Plus",
+        "feature1": "All features from Package 1",
+        "feature2": "Personalized CV updating as per Dubai Standards",
+        "feature3": "Industry classification & job matching",
+        "feature4": "Appointments with 2 consultancies in Dubai",
+        "blue": " pack-2",
+        "fees": "2999"
+    }
+    ,
+      {
+        "category": "ELITE",
+        "packageName": "Package 3",
+        "packageDesc": "Premier Dubai Job Seeker",
+        "feature1": "All features from Package 1 & 2",
+        "feature2": "30-minute one-to-one video call consultation",
+        "feature3": "Guaranteed 2 Job Interviews",
+        "feature4": "Travel ticket assistance",
+        "feature5": "Visa assistance",
+        "feature6": "Accommodation arrangements in Dubai",
+        "feature7": "Key assistance in Dubai during job hunt",
+        "feature8": "SIM card arrangement",
+        "feature9": "Travel card (per-loaded forex card)",
+        "feature10": "Airport pickup and dropoff",
+        "check": "ri-check-line",
+        "fees": "19999"
+    }
+
+]

@@ -1,0 +1,26 @@
+[
+    {
+        "Title" : "Successful Job Placements",
+        "Image" : "/Images/about/job-placements.jpg",
+        "Number": "500"
+    }
+    ,
+    {
+        "Title" : "Personalized Guidance ",
+        "Image" : "/Images/about/guidance.jpg",
+        "Number": "100"
+    }
+    ,
+    {
+        "Title" : "Support to address all queries",
+        "Image" : "/Images/about/support.jpg",
+        "Number": "445"
+    }
+    ,
+    {
+        "Title" : "Clients Satisfaction",
+        "Image" : "/Images/about/client.jpg",
+        "Number": "165"
+    }
+    
+]

@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Jost:ital,wght@0,100..900;1,100..900&family=Kumbh+Sans:wght@100..900&family=Manrope:wght@200..800&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Righteous&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+
+:root {
+    /* Fonts */
+    --font-family: "Plus Jakarta Sans", sans-serif;
+    --second-family: "Jost", sans-serif;
+    --third-family: "Inter", sans-serif;
+    --fourth-family: "Righteous", sans-serif;
+    --font3: "Kumbh Sans", sans-serif;
+    --font5: "Roboto", sans-serif;
+    --font6: "Manrope", sans-serif;
+    /* Colors */
+    --primary: #00113a;
+    --white: #fff;
+    --black: #000;
+    --heading: #17012c;
+    --btn-border: #e4e4e4;
+    --border-right: #ffffff22;
+    --bg: #f6f2f2;
+    --bg2: #c7cad0;
+    --grey: #504e4e;
+    --p: #645E80;
+    --red: #FF0000; 
+  }
